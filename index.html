@@ -1,39 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primera web</title>
-    <style>
-        body {
-            background: #09090b;
-            color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding-top: 100px;
-        }
-
-        h1 {
-            color: #8b5cf6;
-        }
-
-        button {
-            background: #8b5cf6;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            border-radius: 8px;
-            cursor: pointer;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programador de Roblox | Portafolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--fondo:#eef1f6;--texto:#172033;--caja:#fff;--azul:#1f63d6}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--fondo:#151b28;--texto:#eef1f6;--caja:#222b3d;--azul:#6ea2ff}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--texto);font:1.05rem/1.65 "Nunito Sans",sans-serif}
+h1,h2,h3{font-family:Fredoka,sans-serif;line-height:1.15}
+main,header div,footer{max-width:900px;margin:auto;padding:0 20px}
+header{background:#1f63d6 radial-gradient(circle,#4b86ea 0 11px,#174ba6 12px 13px,transparent 14px) 0 0/40px 40px;color:#fff;padding:64px 0}
+header div>*{background:#172033;width:fit-content;max-width:100%;padding:6px 16px}
+h1{font-size:clamp(2rem,7vw,3.6rem)}
+.boton{display:inline-block;margin-top:20px;background:#ffc928;color:#172033;font-weight:700;padding:12px 22px;border-radius:6px;text-decoration:none;box-shadow:0 5px 0 #b88a00}
+.boton:active{transform:translateY(4px);box-shadow:0 1px 0 #b88a00}
+section{margin:56px 0}
+h2{font-size:1.9rem;margin-bottom:18px}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+li{background:var(--caja);border-top:8px solid var(--c,var(--azul));border-radius:6px;padding:18px}
+a{color:var(--azul)}
+footer{padding-bottom:40px}
+</style>
 </head>
 <body>
-
-    <h1>¡Bienvenido a mi web!</h1>
-    <p>Mi primera página creada con GitHub Pages.</p>
-    <button onclick="alert('¡Hola!')">Haz clic aquí</button>
-
+<header><div>
+  <h1>Creo juegos de Roblox</h1>
+  <p>Soy TU NOMBRE, programador, builder y animador.</p>
+  <a class="boton" href="#contacto">Contratar mis servicios</a>
+</div></header>
+<main>
+<section>
+  <h2>Sobre mí</h2>
+  <p>Desarrollo juegos en Roblox Studio. Puedo encargarme de una parte de tu proyecto o ayudarte desde la idea hasta el juego funcionando.</p>
+</section>
+<section>
+  <h2>Servicios</h2>
+  <ul>
+    <li style="--c:#1f63d6"><h3>Programación</h3><p>Sistemas y mecánicas en Luau para tu juego.</p></li>
+    <li style="--c:#e2453c"><h3>Modelado</h3><p>Modelos y objetos a la medida de tu estilo.</p></li>
+    <li style="--c:#2ea864"><h3>Building</h3><p>Mapas, zonas y escenarios decorados.</p></li>
+    <li style="--c:#ffc928"><h3>Animación</h3><p>Animaciones para personajes, herramientas y objetos.</p></li>
+    <li style="--c:#8a5cd1"><h3>Juegos completos</h3><p>Programación, construcción y animación en un solo encargo.</p></li>
+  </ul>
+</section>
+<section>
+  <h2>Proyectos</h2>
+  <ul>
+    <li><h3>Ciudad con vida</h3><p>Autos, semáforos, aves y peatones que caminan por las aceras.</p></li>
+    <li><h3>Huevos y espadas</h3><p>Colecciones ordenadas por rareza, con animaciones y efectos.</p></li>
+    <li><h3>Isla navideña</h3><p>Escenario decorado con árboles, flores y detalles de temporada.</p></li>
+  </ul>
+</section>
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Cuéntame qué juego tienes en mente.</p>
+  <p>Discord: TU_USUARIO</p>
+  <p>Correo: <a href="mailto:tucorreo@ejemplo.com">tucorreo@ejemplo.com</a></p>
+</section>
+</main>
+<footer>© 2026 TU NOMBRE</footer>
 </body>
 </html>
-
