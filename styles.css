@@ -448,3 +448,22 @@ a {
 
 }
 
+/* INDICADOR DE DESPLAZAMIENTO */
+
+.scroll-indicator {
+    text-decoration: none;
+    position: absolute;
+    right: 0;
+    bottom: 85px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 550px) {
+    .scroll-indicator {
+        display: none;
+    }
+}
+
