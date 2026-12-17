@@ -467,3 +467,168 @@ a {
     }
 }
 
+/* ========================================
+   KYROX — WARM DARK THEME
+======================================== */
+
+:root {
+    --background: #17120F;
+    --foreground: #F5E8D5;
+    --secondary: #B9A58F;
+    --border: #38291F;
+    --surface: #241B16;
+    --accent: #D98B45;
+}
+
+/* FONDO GENERAL */
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+}
+
+/* NAVEGACIÓN */
+
+.header {
+    background: rgba(23, 18, 15, 0.92);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-links a {
+    color: #B9A58F;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #E9AD70;
+}
+
+.logo span {
+    color: #D98B45;
+}
+
+/* PRESENTACIÓN */
+
+.hero h1 {
+    color: #F5E8D5;
+}
+
+.hero h1 span {
+    color: #D98B45;
+}
+
+.hero-description {
+    color: #B9A58F;
+}
+
+.hero-label {
+    color: #C8AE91;
+}
+
+.status-dot {
+    background: #D98B45;
+    box-shadow: 0 0 0 4px rgba(217, 139, 69, 0.15);
+}
+
+/* BOTONES */
+
+.button-dark {
+    background: #D98B45;
+    color: #17120F;
+    border-color: #D98B45;
+}
+
+.button-dark:hover {
+    background: #E9AD70;
+    border-color: #E9AD70;
+}
+
+.button-light {
+    background: transparent;
+    color: #F5E8D5;
+    border-color: #574233;
+}
+
+.button-light:hover {
+    border-color: #D98B45;
+    color: #E9AD70;
+}
+
+/* SECCIONES */
+
+.section {
+    border-color: var(--border);
+}
+
+.section h2 {
+    color: #F5E8D5;
+}
+
+.section > p:not(.eyebrow) {
+    color: #B9A58F;
+}
+
+.eyebrow {
+    color: #D98B45;
+}
+
+/* PROYECTOS */
+
+.project-card {
+    background: #241B16;
+    border-color: #38291F;
+}
+
+.project-card:hover {
+    background: #2D2119;
+    border-color: #D98B45;
+}
+
+.project-card h3 {
+    color: #F5E8D5;
+}
+
+.project-card p {
+    color: #B9A58F;
+}
+
+.project-card span {
+    color: #D98B45;
+}
+
+/* HABILIDADES */
+
+.skills-list span {
+    color: #F5E8D5;
+    border-color: #493528;
+}
+
+.skills-list span:hover {
+    background: #D98B45;
+    color: #17120F;
+    border-color: #D98B45;
+}
+
+/* SCROLL */
+
+.scroll-indicator span {
+    color: #B9A58F;
+}
+
+.scroll-line {
+    background: #D98B45;
+}
+
+/* FOOTER */
+
+.footer {
+    border-color: var(--border);
+}
+
+.footer p {
+    color: #B9A58F;
+}
+
+.footer .logo {
+    color: #F5E8D5;
+}
