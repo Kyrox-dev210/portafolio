@@ -816,3 +816,103 @@ body {
     }
 }
 
+/* ========================================
+   KYROX — SOCIAL BUTTONS PRO
+======================================== */
+
+.social-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-top: 35px;
+}
+
+.social-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    min-width: 145px;
+    height: 52px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 650;
+    letter-spacing: 0.2px;
+    transition: all 0.3s ease;
+}
+
+.social-button svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+.social-arrow {
+    font-size: 15px;
+    margin-left: auto;
+    opacity: 0.65;
+    transition: transform 0.3s ease;
+}
+
+.social-button:hover .social-arrow {
+    transform: translate(3px, -3px);
+}
+
+/* GITHUB */
+
+.social-button.button-dark {
+    background: #D98B45;
+    color: #17120F;
+    border: 1px solid #D98B45;
+}
+
+.social-button.button-dark:hover {
+    background: #E9AD70;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(217, 139, 69, 0.18);
+}
+
+/* DISCORD */
+
+.social-button.button-discord {
+    background: #5865F2;
+    color: #FFFFFF;
+    border: 1px solid #5865F2;
+}
+
+.social-button.button-discord:hover {
+    background: #4752C4;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(88, 101, 242, 0.2);
+}
+
+/* TIKTOK */
+
+.social-button.button-tiktok {
+    background: #241B16;
+    color: #F5E8D5;
+    border: 1px solid #574233;
+}
+
+.social-button.button-tiktok:hover {
+    background: #302219;
+    color: #E9AD70;
+    border-color: #D98B45;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(217, 139, 69, 0.12);
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+    .social-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .social-button {
+        width: 100%;
+    }
+}
+
