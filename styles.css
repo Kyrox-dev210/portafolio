@@ -708,3 +708,111 @@ body {
     }
 }
 
+/* ========================================
+   KYROX — ABOUT & SPECIALTIES
+======================================== */
+
+.about-description {
+    max-width: 750px !important;
+    line-height: 1.9;
+    margin-bottom: 45px;
+}
+
+.specialties-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.specialty-card {
+    background: #241B16;
+    border: 1px solid #38291F;
+    border-radius: 9px;
+    padding: 27px;
+    min-height: 190px;
+    transition: all 0.3s ease;
+}
+
+.specialty-card:hover {
+    transform: translateY(-5px);
+    border-color: #D98B45;
+    background: #2D2119;
+}
+
+.specialty-card span {
+    color: #D98B45;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.specialty-card h3 {
+    color: #F5E8D5;
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.specialty-card p {
+    color: #B9A58F;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   SOCIAL BUTTONS
+======================================== */
+
+.social-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.button-discord {
+    background: #5865F2;
+    color: #FFFFFF;
+    border: 1px solid #5865F2;
+}
+
+.button-discord:hover {
+    background: #4752C4;
+    transform: translateY(-3px);
+}
+
+.button-tiktok {
+    background: #241B16;
+    color: #F5E8D5;
+    border: 1px solid #574233;
+}
+
+.button-tiktok:hover {
+    background: #D98B45;
+    color: #17120F;
+    border-color: #D98B45;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .specialties-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .specialties-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .social-buttons {
+        flex-direction: column;
+    }
+
+    .social-buttons .button {
+        width: 100%;
+    }
+}
+
